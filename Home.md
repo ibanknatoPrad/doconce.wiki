@@ -72,3 +72,7 @@ https://youtu.be/1VL2fl1_wB8
 Euler’s pioneering equation, the ‘most beautiful equation in mathematics’, links the five most important constants in the subject: 1, 0, π, e and i. Central to both mathematics and physics, it has also featured in a criminal court case, on a postage stamp, and appeared twice in The Simpsons. So what is this equation – and why is it pioneering?
 
 Professor Robin Wilson is Emeritus Gresham Professor of Geometry, Emeritus Professor of Pure Mathematics at the Open University, and a former Fellow of Keble College, Oxford University.
+
+
+π C e=
+

@@ -37,7 +37,7 @@ https://ibanknatoprad.github.io/doconce/doc/pub/mathjax/math_test_html.html
 ㄱ
 # examples generated with d'bÅRPpAS (on Physic Chemie d'wÅRdginal: ДвАРРрАс нОтА ПРАДуксён 🐄 Бök сk гØ = keykö n=MATh.PI* C*e ) ibanknÅтØ₽rÅdböckㅎønCe
 
-*n=MATh.PI små π (маленькое пи, в ОтЛиЧии От ПБоЛшÖㄱгО 
+*n=MATh.PI små π (маленькое п_и, в ОтЛиЧии От [П_БоЛшÖㄱгО](https://github.com/barionleg/3.142857142857143/wiki/old_pi) имеет 15 цифр после запятой и гармоничен.
 нккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккк)
 
 

@@ -49,8 +49,11 @@ Pi is the ratio between the circumference and diameter of a circle. Tau, on the 
 
 🎎 dock, jag (📺ARd) skrev 🦖 TT för att pecka mot 🆚 П = 3.1415 (🚐 mina döttrars 🎂 födelse AnniversaRµ vid 🔛 JANUARY (JANUARI 1994 & 2008, med skillnadet av 14 ÅR, jag och Nota haft genetic sequens D.A.Y. exact samma dygn, med relicted resultatet). vansinnigt gau?  
 
-och nu blev jag ARchimed för andra II✖ㅎ gången, då remembæred jag små Pi skiljad med snickarrëpi  med massor av decimaler, då har det just 15, och harmoniskt, vie HARckoHEh Familj meddlem ske uttalla sig i kort, just vi MÄPhysicer (mÄfyhosicer de som studierar h²o generation av enorm 🔅 ljus och vilka tror att AurorA d'bÅRgaLJUS kan vara typ uPploadung & 💹 dow-JoNes väg efter/för livet. Typ TelescoRR / TelescoøP ... 
+och nu blev jag ARchimed för andra II✖ㅎ gången, då remembæred jag små Pi skiljad med stor snickarrëpi П med massor av decimaler, då har det just 15, och harmoniskt, vie HARckoHEh Familj meddlem ske uttalla sig i kort, just vi MÄPhysicer (mÄfyhosicer de som studierar h²o generation av enorm 🔅 ljus och vilka tror att AurorA d'bÅRgaLJUS kan vara typ uPploadung & 💹 dow-JoNes väg efter/för livet. Typ TelescoRR / TelescoøP ... 
 
+de som minns ₽_Russian eller Physic Chemie sky d'wårginal Pycckuü jag påmminner att då små N = n är ochså pi i handskrift, men tryckt п, medan står П.
+
+det kan låta 🎶  som unglaublicht sagan, men jag påminner att i Georgienù
 
 
 τ = 2π

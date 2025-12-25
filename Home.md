@@ -57,3 +57,18 @@ det kan låta 🎶  som unglaublicht sagan, men jag påminner att i Georgienù
 
 
 τ = 2π
+
+🦖 T 🦖 🦖 TT
+
+Новаторское уравнение Эйлера , «самое красивое уравнение в математике», связывает пять важнейших констант в этой области: 1, 0, π, e и i. Занимая центральное место как в математике, так и в физике, оно также фигурировало в уголовном деле, на почтовой марке и дважды появлялось в мультсериале «Симпсоны».
+
+ეილერის პიონერული განტოლება , „მათემატიკაში ყველაზე ლამაზი განტოლება“, აკავშირებს საგნის ხუთ უმნიშვნელოვანეს მუდმივას: 1, 0, π, e და i. ის, რომელიც მათემატიკასა და ფიზიკაში ცენტრალურ ადგილს იკავებს, ასევე წარმოდგენილია სისხლის სამართლის სასამართლო საქმეში, საფოსტო მარკაზე და ორჯერ გამოჩნდა სერიალ „სიმფსონებში“.
+
+https://youtu.be/1VL2fl1_wB8
+
+<img width="366" height="268" alt="image" src="https://github.com/user-attachments/assets/e3a94bac-b1c8-4dfc-9efc-bad8b5c9e4aa" />
+
+
+Euler’s pioneering equation, the ‘most beautiful equation in mathematics’, links the five most important constants in the subject: 1, 0, π, e and i. Central to both mathematics and physics, it has also featured in a criminal court case, on a postage stamp, and appeared twice in The Simpsons. So what is this equation – and why is it pioneering?
+
+Professor Robin Wilson is Emeritus Gresham Professor of Geometry, Emeritus Professor of Pure Mathematics at the Open University, and a former Fellow of Keble College, Oxford University.

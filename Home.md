@@ -34,11 +34,11 @@ https://ibanknatoprad.github.io/doconce/doc/pub/mathjax/math_test_html.html
 
 # & more then 112 links to explore 
 
-https://github.com/search?q=repo%3AibanknatoPrad%2Fdoconce%20.html&type=code
+ㄱ
+# examples generated with d'bÅRPpAS (on Physic Chemie d'wÅRdginal: ДвАРРрАс нОтА ПРАДуксён 🐄 Бök сk гØ = keykö n=MATh.PI* C*e ) ibanknÅтØ₽rÅdböckㅎønCe
 
-# examples generated with d'bÅRPpAS (on Physic Chemie d'wÅRdginal: ДвАРРрАс нОтА ПРАДуксён 🐄 Бёк ск гØ = keykö n=MATh.PI* C*e ) ibanknÅтØ₽rÅdböckㅎønCe
-
-*n=MATh.PI små π 
+*n=MATh.PI små π (маленькое пи, в ОтЛиЧии От ПБоЛшÖㄱгО 
+нккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккк)
 
 
 [What is pi doubled called? ](https://www.mathnasium.com/blog/tau-constant-better-pi)

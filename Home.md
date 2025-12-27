@@ -88,13 +88,14 @@ The Point is we can never write out Pi in a fall althoughThe Point is we can nev
 
 თუმცა 2024 წლის 5 მაისს იკაკო გამოთვალა პი დე ჰარმონიკლიცკ, ღომლითაც შეიქმნება ჰარმონიული კვანტური გამოთვლები, ვარსკვლავთშორისი მიმოსვლა ვარპ ტექნოლოგიებზე დაყრდნობით. კლასიკური მოციკა და მუსიკა დაიხვეწება და სამკურნალო სამედიცინო ვერკტუგად გარდაიქმნება. თერმოაკუსტიკა იმდენად განვითარდება, რომ ამ პატარა პლანეტის სახელი ყველას ეცოდინება და მათ მობინადრეებს დიდ პატიცს ნიაგებენ და მადლიერნი იქნებიან მათთი, ვადამიანები ყველა სხვა პლანეტაზე, გალაქტიკაში თუ სხვა სამყაროების ლეიაუთებში თუ ლაიერებში  (შრეებში) ...
 
-```
-<html>
-<body>
-<!--StartFragment-->
-Function | Description
+___
 
-Function	Description
+# [Function <math.h> Description](https://www.w3schools.com/c/c_ref_math.php)
+
+
+```
+
+
 acos(x)	Returns the arccosine of x, in radians
 acosh(x)	Returns the hyperbolic arccosine of x
 asin(x)	Returns the arcsine of x, in radians

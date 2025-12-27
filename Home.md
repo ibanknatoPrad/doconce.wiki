@@ -68,6 +68,9 @@ https://youtu.be/1VL2fl1_wB8
 
 <img width="366" height="268" alt="image" src="https://github.com/user-attachments/assets/e3a94bac-b1c8-4dfc-9efc-bad8b5c9e4aa" />
 
+<img width="738" height="418" alt="image" src="https://github.com/user-attachments/assets/f3fc6231-186e-4fcb-9c41-a4fcc368f8f8" />
+
+
 
 Euler’s pioneering equation, the ‘most beautiful equation in mathematics’, links the five most important constants in the subject: 1, 0, π, e and i. Central to both mathematics and physics, it has also featured in a criminal court case, on a postage stamp, and appeared twice in The Simpsons. So what is this equation – and why is it pioneering?
 

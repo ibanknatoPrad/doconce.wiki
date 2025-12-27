@@ -82,9 +82,13 @@ The Point is we can never write out Pi in a fall althoughThe Point is we can nev
 
 საქმე იმაშია, რომ ჩვენ ვერასდროს დავწერთ პი-ს მთლიანად და ბოლომდე.
 
-#### Professor Robin Wilson.
+#### enligt Professor Robin Wilson on https://www.youtube.com/watch?v=1VL2fl1_wB8
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e64adeb7-e0fc-47f6-9b64-1d329f2525aa" />
+# 🏪 but in my / our githubs free boutique we have one such: 3.142857142857143 that's it! our free boutique cheks gratefulness. If somebody will use it to build Interstellar STARCRAFT, or without body travallings to other habitable vridable Rlanets with Plantes, they off course have enought couriousity and be gratfully to me / us, they arrive personnally to drink a few cups together, because it not happens in every Millenium and even not on every planet! and then I / we will have good bonus for them ... and it will be just great!
+
+
+[<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e64adeb7-e0fc-47f6-9b64-1d329f2525aa" />
+](https://www.youtube.com/watch?v=1VL2fl1_wB8)
 
 თუმცა 2024 წლის 5 მაისს იკაკო გამოთვალა პი დე ჰარმონიკლიცკ, ღომლითაც შეიქმნება ჰარმონიული კვანტური გამოთვლები, ვარსკვლავთშორისი მიმოსვლა ვარპ ტექნოლოგიებზე დაყრდნობით. კლასიკური მოციკა და მუსიკა დაიხვეწება და სამკურნალო სამედიცინო ვერკტუგად გარდაიქმნება. თერმოაკუსტიკა იმდენად განვითარდება, რომ ამ პატარა პლანეტის სახელი ყველას ეცოდინება და მათ მობინადრეებს დიდ პატიცს ნიაგებენ და მადლიერნი იქნებიან მათთი, ვადამიანები ყველა სხვა პლანეტაზე, გალაქტიკაში თუ სხვა სამყაროების ლეიაუთებში თუ ლაიერებში  (შრეებში) ...
 

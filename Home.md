@@ -216,6 +216,9 @@ outside of a circle and doubling the number of sides until he reached a 96-sided
 that π was between 223/71 and 22/7, a value of roughly 3.1408. The development of computers allowed American
 mathematician John Wrench to accurately reach 1,120 digits in 1949 and today with supercomputing power more than a
 trillion ongoing digits have been calculated.
+
+<img width="538" height="353" alt="image" src="https://github.com/user-attachments/assets/93c54094-530e-4e03-8a32-d4b0c714982a" />
+
 FIG. 2. Greek mathematician Archimedes used a geometrical approach by drawing a hexagon inside and outside of a
 circle and doubling the number of sides until he reached a 96-sided polygon.
 The ancient Egyptians developed a 365 day solar calendar and by using a sexagesimal time system with the base number 60 it
@@ -227,6 +230,9 @@ of “ π 2 m/s 2
 ”.
 www.tsijournals.com | February-2018
 3
+
+<img width="576" height="411" alt="image" src="https://github.com/user-attachments/assets/af48349a-6f80-4f85-b57e-491f3be5f22e" />
+
 FIG. 3. Upon using the equation that describes the half-period of a pendulum, if T and L are both set as “one”, the
 acceleration due to Earth’s gravity must be represented by a value of “ π 2 m/s 2
 ”.
@@ -238,6 +244,9 @@ length, which is why today “ g ” is considered 9.8066 m/s 2 rather than π 2
 . Upon combining this Pendulum Equation
 with Newton’s Second Law and Einstein’s Equivalence Principle, the author found that something amazing happens when
 the unit values for time, length, force and energy are all set to “one” (FIG. 4).
+
+<img width="636" height="516" alt="image" src="https://github.com/user-attachments/assets/fef48388-41d8-412e-a6d3-19a4aa5c06eb" />
+
 FIG. 4. The speed of light should be defined as “exactly 299,792,458 meters per second in a vacuum,
 when values of length and time are determined at a gravitational field strength of π 2 m/s 2
 ”.
@@ -277,58 +286,6 @@ ___
 нккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккк)
 
 
-[What is pi doubled called? ](https://www.mathnasium.com/blog/tau-constant-better-pi)
-
-Pi is the ratio between the circumference and diameter of a circle. Tau, on the other hand, is the ratio between the circumference and radius of a circle; simply put, it is double the value of pi, (τ = 2π). The controversy around pi versus tau has only recently become well-known.
-
-27 juni 2025 åsikt
-
-🎎 dock, jag (📺ARd) skrev 🦖 TT för att pecka mot 🆚 П = 3.1415 (🚐 mina döttrars 🎂 födelse AnniversaRµ vid 🔛 JANUARY (JANUARI 1994 & 2008, med skillnadet av 14 ÅR, jag och Nota haft genetic sequens D.A.Y. exact samma dygn, med relicted resultatet). vansinnigt gau?  
-
-och nu blev jag ARchimed för andra II✖ㅎ gången, då remembæred jag små Pi skiljad med stor snickarrëpi П med massor av decimaler, då har det just 15, och harmoniskt, vie HARckoHEh Familj meddlem ske uttalla sig i kort, just vi MÄPhysicer (mÄfyhosicer de som studierar h²o generation av enorm 🔅 ljus och vilka tror att AurorA d'bÅRgaLJUS kan vara typ uPploadung & 💹 dow-JoNes väg efter/för livet. Typ TelescoRR / TelescoøP ... 
-
-de som minns ₽_Russian eller Physic Chemie sky d'wårginal Pycckuü jag påmminner att då små N = n är ochså pi i handskrift, men tryckt п, medan står П.
-
-det kan låta 🎶  som unglaublicht sagan, men jag påminner att i Georgienù
-
-
-τ = 2π
-
-🦖 T 🦖 🦖 TT
-
-Новаторское уравнение Эйлера , «самое красивое уравнение в математике», связывает пять важнейших констант в этой области: 1, 0, π, e и i. Занимая центральное место как в математике, так и в физике, оно также фигурировало в уголовном деле, на почтовой марке и дважды появлялось в мультсериале «Симпсоны».
-
-ეილერის პიონერული განტოლება , „მათემატიკაში ყველაზე ლამაზი განტოლება“, აკავშირებს საგნის ხუთ უმნიშვნელოვანეს მუდმივას: 1, 0, π, e და i. ის, რომელიც მათემატიკასა და ფიზიკაში ცენტრალურ ადგილს იკავებს, ასევე წარმოდგენილია სისხლის სამართლის სასამართლო საქმეში, საფოსტო მარკაზე და ორჯერ გამოჩნდა სერიალ „სიმფსონებში“.
-
-https://youtu.be/1VL2fl1_wB8
-
-<img width="366" height="268" alt="image" src="https://github.com/user-attachments/assets/e3a94bac-b1c8-4dfc-9efc-bad8b5c9e4aa" />
-
-<img width="738" height="418" alt="image" src="https://github.com/user-attachments/assets/f3fc6231-186e-4fcb-9c41-a4fcc368f8f8" />
-
-
-
-Euler’s pioneering equation, the ‘most beautiful equation in mathematics’, links the five most important constants in the subject: 1, 0, π, e and i. Central to both mathematics and physics, it has also featured in a criminal court case, on a postage stamp, and appeared twice in The Simpsons. So what is this equation – and why is it pioneering?
-
-Professor Robin Wilson is Emeritus Gresham Professor of Geometry, Emeritus Professor of Pure Mathematics at the Open University, and a former Fellow of Keble College, Oxford University.
-
-The Point is we can never write out Pi in a fall althoughThe Point is we can never write out Pi  
-
-Суть в том, что мы никогда не сможем записать число Пи.
-
-საქმე იმაშია, რომ ჩვენ ვერასდროს დავწერთ პი-ს მთლიანად და ბოლომდე.
-
-#### enligt Professor Robin Wilson on https://www.youtube.com/watch?v=1VL2fl1_wB8
-
-# 🏪 but in my / our githubs free boutique we have one such: 3.142857142857143 that's it! our free boutique cheks gratefulness. If somebody will use it to build Interstellar STARCRAFT, or without body travallings to other habitable vridable Rlanets with Plantes, they off course have enought couriousity and be gratfully to me / us, they arrive personnally to drink a few cups together, because it not happens in every Millenium and even not on every planet! and then I / we will have good bonus for them ... and it will be just great!
-
-
-[<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e64adeb7-e0fc-47f6-9b64-1d329f2525aa" />
-](https://www.youtube.com/watch?v=1VL2fl1_wB8)
-
-თუმცა 2024 წლის 5 მაისს იკაკო გამოთვალა პი დე ჰარმონიკლიცკ, ღომლითაც შეიქმნება ჰარმონიული კვანტური გამოთვლები, ვარსკვლავთშორისი მიმოსვლა ვარპ ტექნოლოგიებზე დაყრდნობით. კლასიკური მოციკა და მუსიკა დაიხვეწება და სამკურნალო სამედიცინო ვერკტუგად გარდაიქმნება. თერმოაკუსტიკა იმდენად განვითარდება, რომ ამ პატარა პლანეტის სახელი ყველას ეცოდინება და მათ მობინადრეებს დიდ პატიცს ნიაგებენ და მადლიერნი იქნებიან მათთი, ვადამიანები ყველა სხვა პლანეტაზე, გალაქტიკაში თუ სხვა სამყაროების ლეიაუთებში თუ ლაიერებში  (შრეებში) ...
-
-___
 
 # [Function <math.h> Description](https://www.w3schools.com/c/c_ref_math.php)
 
@@ -396,3 +353,74 @@ trunc(x)	Returns the integer part of x
 
 ```
 
+
+
+
+[What is pi doubled called? ](https://www.mathnasium.com/blog/tau-constant-better-pi)
+
+Pi is the ratio between the circumference and diameter of a circle. Tau, on the other hand, is the ratio between the circumference and radius of a circle; simply put, it is double the value of pi, (τ = 2π). The controversy around pi versus tau has only recently become well-known.
+
+27 juni 2025 åsikt
+
+🎎 dock, jag (📺ARd) skrev 🦖 TT för att pecka mot 🆚 П = 3.1415 (🚐 mina döttrars 🎂 födelse AnniversaRµ vid 🔛 JANUARY (JANUARI 1994 & 2008, med skillnadet av 14 ÅR, jag och Nota haft genetic sequens D.A.Y. exact samma dygn, med relicted resultatet). vansinnigt gau?  
+
+och nu blev jag ARchimed för andra II✖ㅎ gången, då remembæred jag små Pi skiljad med stor snickarrëpi П med massor av decimaler, då har det just 15, och harmoniskt, vie HARckoHEh Familj meddlem ske uttalla sig i kort, just vi MÄPhysicer (mÄfyhosicer de som studierar h²o generation av enorm 🔅 ljus och vilka tror att AurorA d'bÅRgaLJUS kan vara typ uPploadung & 💹 dow-JoNes väg efter/för livet. Typ TelescoRR / TelescoøP ... 
+
+de som minns ₽_Russian eller Physic Chemie sky d'wårginal Pycckuü jag påmminner att då små N = n är ochså pi i handskrift, men tryckt п, medan står П.
+
+det kan låta 🎶  som unglaublicht sagan, men jag påminner att i Georgienù
+
+
+τ = 2π
+
+🦖 T 🦖 🦖 TT
+
+Новаторское уравнение Эйлера , «самое красивое уравнение в математике», связывает пять важнейших констант в этой области: 1, 0, π, e и i. Занимая центральное место как в математике, так и в физике, оно также фигурировало в уголовном деле, на почтовой марке и дважды появлялось в мультсериале «Симпсоны».
+
+ეილერის პიონერული განტოლება , „მათემატიკაში ყველაზე ლამაზი განტოლება“, აკავშირებს საგნის ხუთ უმნიშვნელოვანეს მუდმივას: 1, 0, π, e და i. ის, რომელიც მათემატიკასა და ფიზიკაში ცენტრალურ ადგილს იკავებს, ასევე წარმოდგენილია სისხლის სამართლის სასამართლო საქმეში, საფოსტო მარკაზე და ორჯერ გამოჩნდა სერიალ „სიმფსონებში“.
+
+https://youtu.be/1VL2fl1_wB8
+
+<img width="366" height="268" alt="image" src="https://github.com/user-attachments/assets/e3a94bac-b1c8-4dfc-9efc-bad8b5c9e4aa" />
+
+<img width="738" height="418" alt="image" src="https://github.com/user-attachments/assets/f3fc6231-186e-4fcb-9c41-a4fcc368f8f8" />
+
+
+
+Euler’s pioneering equation, the ‘most beautiful equation in mathematics’, links the five most important constants in the subject: 1, 0, π, e and i. Central to both mathematics and physics, it has also featured in a criminal court case, on a postage stamp, and appeared twice in The Simpsons. So what is this equation – and why is it pioneering?
+
+Professor Robin Wilson is Emeritus Gresham Professor of Geometry, Emeritus Professor of Pure Mathematics at the Open University, and a former Fellow of Keble College, Oxford University.
+
+The Point is we can never write out Pi in a fall althoughThe Point is we can never write out Pi  
+
+Суть в том, что мы никогда не сможем записать число Пи.
+
+საქმე იმაშია, რომ ჩვენ ვერასდროს დავწერთ პი-ს მთლიანად და ბოლომდე.
+
+#### enligt Professor Robin Wilson on https://www.youtube.com/watch?v=1VL2fl1_wB8
+
+# 🏪 but in my / our githubs free boutique we have one such: 3.142857142857143 that's it! our free boutique cheks gratefulness. If somebody will use it to build Interstellar STARCRAFT, or without body travallings to other habitable vridable Rlanets with Plantes, they off course have enought couriousity and be gratfully to me / us, they arrive personnally to drink a few cups together, because it not happens in every Millenium and even not on every planet! and then I / we will have good bonus for them ... and it will be just great!
+
+
+[<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e64adeb7-e0fc-47f6-9b64-1d329f2525aa" />
+](https://www.youtube.com/watch?v=1VL2fl1_wB8)
+
+თუმცა 2024 წლის 5 მაისს იკაკო გამოთვალა პი დე ჰარმონიკლიცკ, ღომლითაც შეიქმნება ჰარმონიული კვანტური გამოთვლები, ვარსკვლავთშორისი მიმოსვლა ვარპ ტექნოლოგიებზე დაყრდნობით. კლასიკური მოციკა და მუსიკა დაიხვეწება და სამკურნალო სამედიცინო ვერკტუგად გარდაიქმნება. თერმოაკუსტიკა იმდენად განვითარდება, რომ ამ პატარა პლანეტის სახელი ყველას ეცოდინება და მათ მობინადრეებს დიდ პატიცს ნიაგებენ და მადლიერნი იქნებიან მათთი, ვადამიანები ყველა სხვა პლანეტაზე, გალაქტიკაში თუ სხვა სამყაროების ლეიაუთებში თუ ლაიერებში  (შრეებში) ...
+
+___
+
+Article wroten on: https://github.com/ibanknatoPrad/doconce/wiki/Home
+
+RELATED тО:
+
+https://github.com/barionleg/Course2ManyBodyMethods/wiki
+
+# &&
+
+https://github.com/composarc/nuct-cc-many-body-methods/wiki/
+
+# &
+
+https://github.com/barionleg/BAO-Simulator/wiki
+
+  
